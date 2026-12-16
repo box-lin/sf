@@ -43,6 +43,7 @@ html, body {
   font-family: var(--font-sans);
   font-size: 15px;
   line-height: 1.55;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -69,6 +70,7 @@ a {
   background: var(--bg-shell);
   padding-bottom: calc(92px + env(safe-area-inset-bottom));
   position: relative;
+  overflow-x: clip;
 }
 
 @media (min-width: 520px) {
@@ -186,6 +188,7 @@ a {
 }
 
 .meta-chip {
+  min-width: 0;
   background: rgba(255, 255, 255, 0.86);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
@@ -215,6 +218,7 @@ a {
 }
 
 .anchor-card {
+  min-width: 0;
   text-align: left;
   padding: 11px 12px;
   border-radius: 14px;
@@ -292,7 +296,7 @@ a {
 
 .day-pills {
   display: flex;
-  gap: 7px;
+  gap: 5px;
   overflow-x: auto;
   scrollbar-width: none;
   padding-bottom: 2px;
@@ -304,9 +308,9 @@ a {
 
 .day-pill {
   flex: 0 0 auto;
-  padding: 6px 13px;
+  padding: 6px 10.5px;
   border-radius: 999px;
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 600;
   color: var(--ink-secondary);
   background: var(--bg-card);
@@ -536,6 +540,10 @@ a {
   align-items: flex-start;
   justify-content: space-between;
   gap: 10px;
+}
+
+.stop-header > div {
+  min-width: 0;
 }
 
 .stop-time-row {
