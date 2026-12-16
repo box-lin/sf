@@ -1,0 +1,497 @@
+// 旧金山湾区 4天3晚冬日漫游数据（2026.12.17 - 12.20）
+// 如需微调酒店、航班或餐厅，直接修改此文件即可生效。
+
+window.TRIP_DATA = {
+  tripStart: '2026-12-17',
+  tripEnd: '2026-12-20',
+
+  days: [
+    {
+      id: 'd0',
+      shortLabel: 'D0 周四晚',
+      dateTag: 'DAY 0 · 12/17 (周四)',
+      title: '深夜抵达湾区 · 入住 San Jose',
+      weather: '🌙 晴朗微凉 7–15°C',
+      color: '#5E6B73',
+      summary: '23:00 落地直接回 San Jose 住处休息养精蓄锐，周五不早起！',
+      callout: '✈️ 机场提示：SJC 圣何塞机场到市区仅 10–15 分钟；SFO 旧金山机场深夜不堵车，走 101/280 到 San Jose 约 40–50 分钟。',
+      stops: [
+        {
+          id: 'd0-arrive',
+          time: '23:00',
+          badge: '抵达入住',
+          badgeType: 'fixed',
+          title: '抵达旧金山湾区 → 入住 San Jose',
+          en: 'Arrival & Check-in · San Jose, CA',
+          desc: '晚上 11 点落地后直接取车或打车回 San Jose 住处办理入住。周四到周日全程常驻 San Jose，不用换酒店，周六晚上看王力宏演唱会就在家门口！',
+          highlights: [
+            '周四晚好好休息，周五上午特意安排 09:45 再出门，拒绝特种兵早起',
+            '顺手确认一下周五进 Google 需要的 Photo ID（护照/驾照）随身带好'
+          ],
+          address: 'San Jose, CA',
+          mapQuery: 'Downtown San Jose, CA'
+        },
+        {
+          id: 'd0-supper',
+          time: '23:30',
+          badge: '深夜补给 · 选去',
+          badgeType: 'optional',
+          title: '落地仪式感：In-N-Out 深夜汉堡',
+          en: 'In-N-Out Burger (Open until 1:00 AM)',
+          desc: '如果下飞机肚子饿了，来加州的第一顿当然是西雅图吃不到的 In-N-Out！紧邻 SJC 机场的分店周四开到凌晨 1:00。',
+          highlights: [
+            '隐藏菜单必点：Double-Double Animal Style + Animal Style Fries（焦糖洋葱+秘制酱）',
+            '偏爱墨西哥风味也可去 San Jose 传奇宵夜 La Victoria Taqueria（招牌橘色辣酱 Orange Sauce）'
+          ],
+          address: '550 Newhall Dr, San Jose, CA 95110',
+          mapQuery: 'In-N-Out Burger 550 Newhall Dr San Jose CA'
+        }
+      ]
+    },
+    {
+      id: 'd1',
+      shortLabel: 'D1 周五',
+      dateTag: 'DAY 1 · 12/18 (周五)',
+      title: '硅谷科技巡礼 · Google 午餐 · 半月湾日落',
+      weather: '🌤️ 多云偶小雨 7–17°C',
+      color: '#1F6F78',
+      summary: '上午逛斯坦福 → 中午固定去 Google 园区干饭打卡 → 下午 1 号公路半月湾看太平洋日落 → 回南湾吃亚洲大餐 & 逛圣诞灯饰。',
+      callout: '🌇 冬日日落提醒：12 月中旬加州约 16:50 日落！如果周五下午碰巧有小雨，半月湾可随时无缝替换为「计算机历史博物馆 + 提前去 Santana Row 喝咖啡逛街」。',
+      stops: [
+        {
+          id: 'd1-stanford',
+          time: '10:00 — 11:35',
+          badge: '硅谷灵魂地标',
+          title: '斯坦福大学漫步',
+          en: 'Stanford University · Palm Drive & Main Quad',
+          desc: '从 San Jose 走风景超美的 I-280 北上，约 25 分钟直达斯坦福。红瓦黄墙西班牙殖民风拱廊配上加州冬日阳光，逛起来特别松弛。',
+          highlights: [
+            '必拍机位：Palm Drive 棕榈大道尽头的 The Oval 草坪 → Main Quad 砂岩拱廊 → 纪念教堂（Memorial Church）',
+            '文艺彩蛋：Cantor Arts Center 门口的罗丹雕塑园（免费看《地狱之门》与《思想者》）',
+            '停车建议：直接导航到 Oval 两侧访客停车位或 Roth Way Garage，ParkMobile 扫码缴费超方便'
+          ],
+          address: '450 Jane Stanford Way, Stanford, CA 94305',
+          mapQuery: 'Stanford University Main Quad, Stanford, CA',
+          mapPin: { x: 186, y: 270, label: '斯坦福大学', day: 'd1', color: '#1F6F78', order: 1, labelAnchor: 'start', labelDx: 15, labelDy: 4 }
+        },
+        {
+          id: 'd1-google',
+          transit: '🚗 开车约 12 分钟（往 Mountain View）',
+          time: '12:00 — 14:15',
+          badge: '★ 固定行程 · 中午干饭',
+          badgeType: 'fixed',
+          variant: 'google',
+          title: 'Google 园区午餐 & 深度打卡',
+          en: 'Googleplex & Google Visitor Experience · Mountain View',
+          desc: '周五核心重头戏！和东道主一起体验传说中的 Google 食堂，饭后在硅谷最色彩缤纷的园区里散步消食、打卡拍照。',
+          highlights: [
+            '园区打卡：经典 Googleplex 园区、彩虹色 Android 雕像草坪、骑一下标志性彩色 Gbike',
+            '新地标推荐：建筑感拉满的 Bay View「龙鳞屋顶」新园区 & Google Visitor Experience（内有对外开放的 Google Store 限定周边、网红咖啡厅与艺术展区）'
+          ],
+          tip: '🪪 访客必看：请务必携带有效 Photo ID（驾照或护照），进入食堂与办公楼需由 Google 员工提前登记并佩戴访客 Badge。',
+          address: '2000 N Shoreline Blvd / 1600 Amphitheatre Pkwy, Mountain View, CA 94043',
+          mapQuery: 'Google Visitor Experience, Mountain View, CA',
+          mapPin: { x: 208, y: 304, label: 'Google 园区', day: 'd1', color: '#1F6F78', order: 2, labelAnchor: 'start', labelDx: 15, labelDy: 4 }
+        },
+        {
+          id: 'd1-hmb',
+          transit: '🚗 翻山穿越红杉林走 CA-84/92，约 38 分钟到海边',
+          time: '15:00 — 17:10',
+          badge: '1号公路 · 太平洋日落',
+          title: '半月湾悬崖步道 & 龙虾卷看日落',
+          en: 'Half Moon Bay · Coastal Trail & Sam\'s Chowder House',
+          desc: '从硅谷翻过红杉山脉瞬间切换到壮阔太平洋！15:30 前到达海边光线最温柔，16:50 静静看一场冬日粉紫色加州落日。',
+          highlights: [
+            '经典点位 ①：Ritz-Carlton Half Moon Bay 海崖步道（Coastal Trail 公众免费进入，悬崖高尔夫草坪与海浪巨出片，傍晚还常有苏格兰风笛手演奏）',
+            '经典点位 ②：Sam\'s Chowder House 坐海边烤火炉吃热乎乎的招牌龙虾卷（Lobster Roll）与蛤蜊浓汤',
+            '雨天 B 计划：若当天海边有雨或起雾，直接改逛山景城「计算机历史博物馆」或去 Stanford Shopping Center 喝杯咖啡'
+          ],
+          tip: '🧥 海边日落前后降温极快、风大，务必带上防风外套！',
+          address: '1 Miramontes Point Rd / 4210 N Cabrillo Hwy, Half Moon Bay, CA 94019',
+          mapQuery: 'Ritz-Carlton Half Moon Bay Coastal Trail, Half Moon Bay, CA',
+          mapPin: { x: 92, y: 244, label: '半月湾日落', day: 'd1', color: '#1F6F78', order: 3, labelAnchor: 'start', labelDx: 14, labelDy: 4 }
+        },
+        {
+          id: 'd1-dinner',
+          transit: '🚗 返回南湾约 45 分钟',
+          time: '18:15 — 20:45',
+          badge: '南湾美食 + 圣诞夜景',
+          title: '南湾亚洲美食大餐 & Santana Row 圣诞夜逛',
+          en: 'South Bay Asian Feast & Santana Row Holiday Lights',
+          desc: '西雅图朋友来南湾必须吃一顿正宗亚洲大餐！Cupertino / Santa Clara 一带中餐、日料、烤肉、火锅卷出天际，饭后顺路逛 Santana Row 圣诞灯光街区。',
+          highlights: [
+            '正餐推荐：日式炭火/居酒屋（Dan Izakaya）、精致川湘粤菜、或台湾小火锅/海底捞（完整清单见底部「美食」页）',
+            '饭后散步：Santana Row 12 月中旬圣诞树与满街暖黄串灯氛围感满分，可以顺手买个 Salt & Straw 创意冰淇淋'
+          ],
+          address: '377 Santana Row, San Jose, CA 95128',
+          mapQuery: 'Santana Row, San Jose, CA',
+          mapPin: { x: 222, y: 396, label: 'Santana Row', day: 'd1', color: '#1F6F78', order: 4, labelAnchor: 'end', labelDx: -15, labelDy: 4 }
+        }
+      ]
+    },
+    {
+      id: 'd2',
+      shortLabel: 'D2 周六',
+      dateTag: 'DAY 2 · 12/19 (周六)',
+      title: '旧金山轻装精华游 · 晚间王力宏演唱会！',
+      weather: '☀️ 多云间晴 8–18°C',
+      color: '#C84B31',
+      summary: '周六把行李全留住处，空车轻装进旧金山玩足 6 小时 → 16:00 准时回 San Jose → 吃晚饭步行去 SAP Center 听王力宏！',
+      callout: '🛡️ 本地人铁律：① 行李留 San Jose 空车进 SF，车内绝不放任何包/购物袋防砸车；② 16:00 务必启程返南湾，从容吃晚饭+安检入场，绝不赶场！',
+      stops: [
+        {
+          id: 'd2-ggb',
+          transit: '🚗 09:00 从 San Jose 走 I-280 最美高速北上，约 55 分钟',
+          time: '10:00 — 11:30',
+          badge: '旧金山名片',
+          title: '金门大桥 & 艺术宫',
+          en: 'Golden Gate Bridge & Palace of Fine Arts',
+          desc: '周末早上 280 一路畅通，沿着水晶湖开进城！先拿下旧金山最经典的「国际橙」金门大桥，再花 5 分钟挪步到湖畔罗马风艺术宫拍大片。',
+          highlights: [
+            '免过桥费最佳机位：南岸 Crissy Field 海滩步道 / Golden Gate Overlook，平视整座红桥超震撼',
+            '明信片俯瞰机位：北岸 Battery Spencer（注意：回程南向过桥自动收 FasTrak 过桥费约 $9–$10，租车需留意手续费）',
+            '艺术宫（Palace of Fine Arts）：距离大桥仅 5 分钟车程，穹顶倒映湖面 + 天鹅，12 月上午光线极柔和'
+          ],
+          address: 'Golden Gate Bridge Welcome Center & 3601 Lyon St, San Francisco, CA',
+          mapQuery: 'Palace of Fine Arts, San Francisco, CA',
+          mapPin: { x: 112, y: 74, label: '金门大桥/艺术宫', day: 'd2', color: '#C84B31', order: 1, labelAnchor: 'end', labelDx: -14, labelDy: 4 }
+        },
+        {
+          id: 'd2-wharf',
+          transit: '🚗 车程约 10 分钟（建议停室内停车楼）',
+          time: '11:45 — 13:20',
+          badge: '海滨午餐 · 双路线可选',
+          title: '渔人码头 / 渡轮大厦周六市集',
+          en: 'Fisherman\'s Wharf (Pier 39) or Ferry Building Farmers Market',
+          desc: '两套风格任选其一，都很顺路！经典打卡选渔人码头，吃货逛市集强烈安利周六限定的渡轮大厦农夫市集。',
+          highlights: [
+            '路线 A（经典打卡）：Pier 39 看晒太阳的海狮群 → Boudin 吃酸面包碗蛤蜊浓汤 → Ghirardelli 广场喝热巧克力',
+            '路线 B（本地吃货最爱）：Ferry Building 渡轮大厦周六农夫市集，现开 Hog Island 生蚝 + 蓝瓶咖啡 + Gott\'s 汉堡'
+          ],
+          tip: '🅿️ 停车建议：优先停 Embarcadero Center Garage 或 Pier 39 Garage 等有安保的室内车库，不要把任何物品留在车内可见处。',
+          address: '1 Ferry Building / Pier 39, San Francisco, CA',
+          mapQuery: 'Ferry Building, San Francisco, CA',
+          mapPin: { x: 152, y: 88, label: '渡轮大厦/码头', day: 'd2', color: '#C84B31', order: 2, labelAnchor: 'start', labelDx: 15, labelDy: 3 }
+        },
+        {
+          id: 'd2-city',
+          transit: '🚗 车程约 10–15 分钟',
+          time: '13:35 — 15:50',
+          badge: '圣诞限定氛围',
+          title: '九曲花街 · 联合广场圣诞树 · 叮当车',
+          en: 'Lombard St · Union Square Holiday Tree & Cable Car',
+          desc: '串起旧金山最有味道的起伏街道与 12 月限定圣诞气氛！时间充裕还可顺路绕去 Alamo Square 拍「六姐妹彩绘屋」或登双子峰看全景。',
+          highlights: [
+            '九曲花街（Lombard St）：八道发卡弯经典地标，站在坡底仰拍最出片',
+            '联合广场（Union Square）：12 月中旬矗立着 Macy\'s 巨型圣诞树与露天滑冰场，顺路在 Powell St 拍铛铛驶过的复古叮当车 Cable Car',
+            '加码二选一：Alamo Square 六姐妹彩绘屋（拍照 15 分钟搞定）或 Twin Peaks 双子峰 360° 俯瞰城市'
+          ],
+          tip: '⏰ 硬性闹钟：16:00 准时结束市区行程走 I-280 回 San Jose，预留充足时间吃晚饭 & 轻装进演唱会！',
+          address: '1070 Lombard St & 333 Post St, San Francisco, CA',
+          mapQuery: 'Union Square, San Francisco, CA',
+          mapPin: { x: 126, y: 118, label: '联合广场/花街', day: 'd2', color: '#C84B31', order: 3, labelAnchor: 'end', labelDx: -14, labelDy: 4 }
+        },
+        {
+          id: 'd2-presdinner',
+          transit: '🚗 16:00 准时走 I-280 返回 San Jose，约 55–65 分钟',
+          time: '17:30 — 18:45',
+          badge: '演唱会最佳拍档',
+          title: 'San Pedro Square Market 演前晚餐',
+          en: 'San Pedro Square Market · 8-Min Walk to SAP Center',
+          desc: '就在 SAP Center 步行 8–10 分钟的宝藏美食市集！先回住处放包换轻装（或直接把车停在 Market 车库），在这里吃完拉面/披萨/Taco 直接溜达进场馆，完美避开场馆门口大堵车。',
+          highlights: [
+            '超省心停车秘籍：停在 Market & San Pedro Square Garage，看完演唱会走回来取车，比停在 SAP Center 门口少堵 20–30 分钟！',
+            '市集周六营业至午夜 00:00，散场后如果想喝一杯或吃夜宵也能无缝续摊'
+          ],
+          address: '87 N San Pedro St, San Jose, CA 95110',
+          mapQuery: 'San Pedro Square Market, San Jose, CA'
+        },
+        {
+          id: 'd2-concert',
+          transit: '🚶 步行 8–10 分钟直达场馆',
+          time: '19:00 入场 · 20:00 开演',
+          badge: '★ 本次旅程最高光',
+          badgeType: 'fixed',
+          variant: 'concert',
+          title: '🎤 王力宏「最好的地方II」世界巡回演唱会',
+          en: 'Wang Leehom · The Best Place II World Tour @ SAP Center',
+          desc: '全场大合唱的梦幻之夜！就在 San Jose 主场馆 SAP Center，散场回住处超近超爽，尽情享受！',
+          highlights: [
+            '时间确认：19:00 开放入场（Doors Open），20:00 正式开演（Showtime），建议 19:15 前抵达安检',
+            '电子票准备：提前在手机里把 Ticketmaster / 购票平台的电子票加入 Apple Wallet 或 Google Wallet，防止现场人多没网打不开',
+            '包袋安检攻略：SAP Center 不强制透明包，但强烈建议背 5"×9"×2" 以内小包走「免 X 光快速通道」；大包/双肩包（最大 20"×14"×11"）须排 X 光长队；场馆无存包服务！',
+            '无现金场馆：场内水吧、小吃、周边仅支持刷卡 / Apple Pay（Cashless）'
+          ],
+          tip: '🚗 散场打车提示：如果不自驾，散场后往东多走 2 个街区到 Santa Clara St 外围叫 Uber/Lyft，好上车又省溢价！',
+          address: '525 W Santa Clara St, San Jose, CA 95113',
+          mapQuery: 'SAP Center at San Jose, 525 W Santa Clara St, San Jose, CA',
+          mapPin: { x: 274, y: 378, label: 'SAP 演唱会', day: 'd2', color: '#5B3A82', order: 4, labelAnchor: 'start', labelDx: 15, labelDy: 4 }
+        }
+      ]
+    },
+    {
+      id: 'd3',
+      shortLabel: 'D3 周日',
+      dateTag: 'DAY 3 · 12/20 (周日)',
+      title: '睡到自然醒 · 湾区早茶 · 苹果飞碟 · 满载返程',
+      weather: '⛅ 多云温和 5–16°C',
+      color: '#C68B2C',
+      summary: '演唱会后睡个懒觉 → 吃顿湾区顶流早茶/Brunch → 打卡 Apple Park 宇宙飞船 → Valley Fair 买咖啡伴手礼 → 从容去机场回西雅图！',
+      callout: '🧳 退房后防盗提醒：周日行李在后备箱时，尽量停在 Cupertino / Valley Fair 等明亮人多的车库，并拉好后备箱遮物帘，人车离开前不留贵重包在座椅上。',
+      stops: [
+        {
+          id: 'd3-dimsum',
+          time: '10:30 — 12:00',
+          badge: '睡到自然醒',
+          title: '湾区顶流广式早茶 / 美式 Brunch',
+          en: 'Koi Palace / Cooking Papa / The Breakfast Club',
+          desc: '前一晚嗨完演唱会，周日睡到 9:30 自然醒退房！吃一顿热腾腾的湾区天花板级早茶或招牌 Brunch，完美开启收官日。',
+          highlights: [
+            '港式早茶首选：Koi Palace 鲤鱼门（Milpitas，周日 10:00 开门，建议提前在 Yelp 线上取号！）或 Cooking Papa 灶王爷（Santa Clara，烧腊+点心性价比之王）',
+            '美式早午餐首选：The Breakfast Club at Midtown（San Jose 本地人气王，华夫饼与班尼迪克蛋超绝）'
+          ],
+          address: '768 Barber Ln, Milpitas / 2830 Homestead Rd, Santa Clara, CA',
+          mapQuery: 'Cooking Papa, 2830 Homestead Rd, Santa Clara, CA',
+          mapPin: { x: 266, y: 342, label: '南湾早茶', day: 'd3', color: '#C68B2C', order: 1, labelAnchor: 'start', labelDx: 15, labelDy: 4 }
+        },
+        {
+          id: 'd3-apple',
+          transit: '🚗 车程约 12–18 分钟（前往 Cupertino）',
+          time: '12:25 — 13:45',
+          badge: '硅谷限定伴手礼',
+          title: 'Apple Park 访客中心（苹果宇宙飞船）',
+          en: 'Apple Park Visitor Center (Sun 11:00–18:00)',
+          desc: '科技朝圣第二站！周日 11:00 开放，在二楼全透明露天阳台近距离远眺苹果传奇“环形飞碟”主楼，还能用 iPad 体验 3D AR 园区沙盘。',
+          highlights: [
+            '二楼露台 & Caffè Macs：点杯苹果园区特调咖啡，吹风晒太阳看“宇宙飞船”',
+            '独家纪念品：一楼商店售卖全球仅此一处才买得到的 Apple Park 限定款 T 恤、帆布袋、明信片与水杯，超适合带回西雅图留念！'
+          ],
+          address: '10600 N Tantau Ave, Cupertino, CA 95014',
+          mapQuery: 'Apple Park Visitor Center, Cupertino, CA',
+          mapPin: { x: 196, y: 364, label: 'Apple Park', day: 'd3', color: '#C68B2C', order: 2, labelAnchor: 'end', labelDx: -15, labelDy: 4 }
+        },
+        {
+          id: 'd3-valleyfair',
+          transit: '🚗 车程约 10 分钟',
+          time: '14:00 — 16:30',
+          badge: '圣诞逛街 + 咖啡打卡',
+          title: 'Valley Fair & Eataly 逛街买伴手礼',
+          en: 'Westfield Valley Fair · Philz Coffee & Eataly Silicon Valley',
+          desc: '北加州最好逛的商场之一，12 月中旬满场圣诞装饰！把湾区特色咖啡、甜品、意大利美食市集和伴手礼一次性收齐。',
+          highlights: [
+            '湾区灵魂咖啡：必喝发源于旧金山的 Philz Coffee 冰 Mint Mojito（薄荷莫吉托拿铁，选 medium sweet & creamy）或 Blue Bottle',
+            '三层意大利美食天堂：Eataly Silicon Valley 逛买手工意大利面、巧克力、提拉米苏与 Gelato',
+            '临行加餐：如果航班偏晚，商场里的鼎泰丰（Din Tai Fung）下午错峰吃一笼小笼包超幸福；或者在附近顺手逛 Trader Joe\'s 买网红零食'
+          ],
+          address: '2855 Stevens Creek Blvd, Santa Clara, CA 95050',
+          mapQuery: 'Westfield Valley Fair, Santa Clara, CA',
+          mapPin: { x: 238, y: 422, label: 'Valley Fair', day: 'd3', color: '#C68B2C', order: 3, labelAnchor: 'start', labelDx: 15, labelDy: 4 }
+        },
+        {
+          id: 'd3-fly',
+          transit: '🚗 按航班提前出发（SJC 约 12 分钟 / SFO 约 45 分钟）',
+          time: '17:00 — 晚间',
+          badge: '平安返程 ✈️',
+          badgeType: 'fixed',
+          title: '前往机场 → 飞回西雅图',
+          en: 'Departure to Seattle (SEA) via SJC or SFO',
+          desc: '结束 4 天 3 晚超充实的湾区阳光与演唱会之旅！祝一路顺风，欢迎下次再来玩～',
+          highlights: [
+            '若从 SJC（圣何塞机场）起飞：距 Valley Fair 仅 10–15 分钟，安检丝滑，起飞前 1.5–2 小时出发即可',
+            '若从 SFO（旧金山机场）起飞：周日傍晚可能有返程车流，建议起飞前 2.5–3 小时从南湾出发（还租车再留 20 分钟）'
+          ],
+          address: 'San Jose Mineta (SJC) / San Francisco Intl (SFO)',
+          mapQuery: 'San Jose Mineta International Airport, CA'
+        }
+      ]
+    }
+  ],
+
+  foods: [
+    {
+      name: 'Koi Palace 鲤鱼门',
+      cat: 'brunch',
+      area: 'Milpitas · 南湾',
+      hours: '周日 10:00–15:00（早茶强烈建议 Yelp 提前取号）',
+      must: '冰烧三层肉、流沙包、鲜虾肠粉、蟹籽烧卖、脆皮烤鸭',
+      note: '湾区名声最响的老牌粤式早茶之一，水准极稳，适合周日睡醒后去大快朵颐。',
+      address: '768 Barber Ln, Milpitas, CA 95035',
+      mapQuery: 'Koi Palace, 768 Barber Ln, Milpitas, CA'
+    },
+    {
+      name: 'Cooking Papa 灶王爷',
+      cat: 'brunch',
+      area: 'Santa Clara · 距 San Jose 超近',
+      hours: '每日 11:00–21:30',
+      must: '明炉烧鸭、脆皮烧肉、干炒牛河、港式奶茶、菠萝油',
+      note: '本地人高频回购的港式烧腊茶餐厅，不用像大早茶楼那样排长队，点菜零踩雷。',
+      address: '2830 Homestead Rd, Santa Clara, CA 95051',
+      mapQuery: 'Cooking Papa, Santa Clara, CA'
+    },
+    {
+      name: 'The Breakfast Club at Midtown',
+      cat: 'brunch',
+      area: 'San Jose',
+      hours: '每日 07:00–15:00',
+      must: 'Churro Waffles 肉桂华夫饼、Crab Cake Benedict、鲜榨橙汁',
+      note: 'San Jose 人气最旺的美式 Brunch 之一，分量超足、环境温暖，周末建议提前 Yelp Waitlist。',
+      address: '1432 W San Carlos St, San Jose, CA 95126',
+      mapQuery: 'The Breakfast Club at Midtown, San Jose, CA'
+    },
+    {
+      name: 'San Pedro Square Market',
+      cat: 'dinner',
+      area: 'Downtown San Jose · 步行去演唱会',
+      hours: '周六 11:00–00:00（散场也能吃！）',
+      must: '手工窑烤披萨、日式拉面、现炸 Churros、精酿啤酒',
+      note: '周六王力宏演唱会前晚餐的最优解！距 SAP Center 走路 8 分钟，吃喝选择多且无需苦等正餐位。',
+      address: '87 N San Pedro St, San Jose, CA 95110',
+      mapQuery: 'San Pedro Square Market, San Jose, CA'
+    },
+    {
+      name: 'Dan Izakaya 居酒屋',
+      cat: 'dinner',
+      area: 'San Jose / Cupertino 交界',
+      hours: '周二至周日 17:00–22:00',
+      must: '炭烤鸡肉串 Yakitori、烤牛舌、海胆刺身、明太子意面',
+      note: '南湾极受欢迎的地道深夜感日式居酒屋，周五逛完半月湾回来吃一顿热腾腾烤串超治愈！',
+      address: '1306 Saratoga Ave, San Jose, CA 95129',
+      mapQuery: 'Dan Izakaya Restaurant, San Jose, CA'
+    },
+    {
+      name: 'Din Tai Fung 鼎泰丰',
+      cat: 'dinner',
+      area: 'Valley Fair · Santa Clara',
+      hours: '每日 11:00–21:00（强烈建议 Yelp 预约或下午错峰）',
+      must: '蟹粉小笼包、红油抄手、排骨蛋炒饭、巧克力小笼包',
+      note: '虽然西雅图也有鼎泰丰，但在 Valley Fair 圣诞逛街时下午错峰吃一笼依旧超满足！',
+      address: '2855 Stevens Creek Blvd #1259, Santa Clara, CA 95050',
+      mapQuery: 'Din Tai Fung Valley Fair, Santa Clara, CA'
+    },
+    {
+      name: 'Sam\'s Chowder House',
+      cat: 'coast',
+      area: 'Half Moon Bay · 1号公路海景',
+      hours: '每日 11:30–20:30',
+      must: '温热黄油龙虾卷 Lobster Roll、新英格兰蛤蜊浓汤、炸鱿鱼圈',
+      note: '周五下午看日落时的王牌海景餐厅，室外露台对着大海烤暖炉，吃一口热龙虾卷太幸福了。',
+      address: '4210 N Cabrillo Hwy, Half Moon Bay, CA 94019',
+      mapQuery: 'Sam\'s Chowder House, Half Moon Bay, CA'
+    },
+    {
+      name: 'Hog Island Oyster Co. @ 渡轮大厦',
+      cat: 'coast',
+      area: 'San Francisco · Ferry Building',
+      hours: '每日 11:30–20:00（周六早上有农夫市集）',
+      must: '加州本地现开生蚝拼盘、烤芝士三明治、蛤蜊浓汤',
+      note: '周六在旧金山强烈推荐！坐在海湾大桥景观位吃新鲜 Tomales Bay 生蚝。',
+      address: '1 Ferry Building #11A, San Francisco, CA 94111',
+      mapQuery: 'Hog Island Oyster Co, Ferry Building, San Francisco, CA'
+    },
+    {
+      name: 'Boudin Bakery 酸面包工坊',
+      cat: 'coast',
+      area: 'San Francisco · 渔人码头',
+      hours: '每日 08:00–20:00',
+      must: 'Sourdough 酸面包碗装蛤蜊浓汤、现烤动物造型酸面包',
+      note: '旧金山百年老字号，第一次逛渔人码头吹着海风喝一碗热浓汤非常经典。',
+      address: '160 Jefferson St, San Francisco, CA 94133',
+      mapQuery: 'Boudin Bakery Fisherman\'s Wharf, San Francisco, CA'
+    },
+    {
+      name: 'Philz Coffee',
+      cat: 'coffee',
+      area: '湾区起源 · Cupertino / Santana Row / SF 多店',
+      hours: '每日 06:00–18:00',
+      must: 'Iced Mint Mojito（冰薄荷莫吉托拿铁，选 medium sweet & creamy）、Tesora',
+      note: '湾区头号招牌咖啡！每一杯都是手冲现调，离西雅图星巴克完全不一样的惊艳口感。',
+      address: '19439 Stevens Creek Blvd, Cupertino, CA 95014',
+      mapQuery: 'Philz Coffee Cupertino, CA'
+    },
+    {
+      name: 'Salt & Straw 手工冰淇淋',
+      cat: 'coffee',
+      area: 'Santana Row · San Jose',
+      hours: '每日 11:00–23:00',
+      must: 'Sea Salt with Caramel Ribbons、Honey Lavender、12月圣诞限定口味',
+      note: '可以无限免费试吃新奇口味！逛 Santana Row 圣诞灯海时来一球超有氛围。',
+      address: '378 Santana Row, San Jose, CA 95128',
+      mapQuery: 'Salt & Straw Santana Row, San Jose, CA'
+    },
+    {
+      name: 'In-N-Out Burger',
+      cat: 'latenight',
+      area: 'San Jose · 近 SJC 机场',
+      hours: '周日至周四至 01:00 AM · 周五周六至 01:30 AM',
+      must: 'Double-Double Animal Style、Animal Style Fries、Neapolitan 奶昔',
+      note: '周四晚 11 点落地加州后的完美深夜补给，热乎又平价！',
+      address: '550 Newhall Dr, San Jose, CA 95110',
+      mapQuery: 'In-N-Out Burger, 550 Newhall Dr, San Jose, CA'
+    },
+    {
+      name: 'La Victoria Taqueria',
+      cat: 'latenight',
+      area: 'Downtown San Jose',
+      hours: '营业至凌晨 02:00–03:00（San Jose 宵夜图腾）',
+      must: 'Super Burrito（Carne Asada）+ 灵魂橘色辣酱 Orange Sauce',
+      note: '圣何塞大学生与本地夜猫子的精神食堂，那个神秘橘色酱汁巨上头，周四深夜或周六演唱会散场都能吃！',
+      address: '140 E San Carlos St, San Jose, CA 95112',
+      mapQuery: 'La Victoria Taqueria, 140 E San Carlos St, San Jose, CA'
+    }
+  ],
+
+  tips: [
+    {
+      type: 'warning',
+      icon: '🚨',
+      title: '旧金山市区防砸车红线（Bipping 铁律）',
+      items: [
+        '<strong>周六空车进城最安全</strong>：把所有行李箱留在 San Jose 住处，绝对不要拉着行李逛旧金山市区。',
+        '<strong>车内零可见物</strong>：离开车时，座椅、脚垫、中控台上连充电线、空购物袋、外套都别留，后备箱也不要在停车场当场打开塞贵重包。',
+        '<strong>停车首选室内车库</strong>：在旧金山尽量停有管理员/闸机的室内停车楼（如 Embarcadero Center Garage、Sutter-Stockton Garage、Pier 39 Garage），避开偏僻路边。'
+      ]
+    },
+    {
+      type: 'concert',
+      icon: '🎤',
+      title: '王力宏演唱会 @ SAP Center 实战攻略',
+      items: [
+        '<strong>时间</strong>：2026/12/19（周六）<strong>19:00 入场</strong>，<strong>20:00 正式开演</strong>。地址：525 W Santa Clara St, San Jose。',
+        '<strong>包袋尺寸规则</strong>：SAP Center 不强制透明包，但<strong>强烈建议只背 5"×9"×2" 以内的小包/斜挎包</strong>，可走免 X 光快速通道；大包或双肩包（上限 20"×14"×11"）必须走 X 光安检长队，且<strong>场馆没有存包处</strong>！',
+        '<strong>门票与支付</strong>：电子票提前存入 Apple/Google Wallet；全场为<strong>无现金场馆（Cashless）</strong>，买水与周边仅收卡/手机支付。',
+        '<strong>停车/散场省 30 分钟秘籍</strong>：停在步行 8 分钟的 Market & San Pedro Square Garage，演前吃晚饭、散场直接绕开场馆出口大堵车；若打 Uber，散场往东走 2 个街区再叫车。'
+      ]
+    },
+    {
+      type: 'normal',
+      icon: '🧥',
+      title: '12 月湾区天气 & 穿衣法则',
+      items: [
+        '<strong>温差大（洋葱穿衣法）</strong>：南湾 San Jose 白天 15–18°C 晒太阳很暖，但日落后掉到 6–8°C；旧金山与半月湾海边风大，体感会更凉 3–5°C。',
+        '<strong>穿搭推荐</strong>：内搭卫衣/针织衫 + 轻羽绒或防风夹克；虽然 12 月偏干爽（比西雅图晴很多！），周五有一点点小雨概率，备把折叠伞或带帽防风衣更安心。',
+        '<strong>墨镜别忘带</strong>：加州冬日正午太阳低角度刺眼，开车和逛斯坦福/旧金山都很实用。'
+      ]
+    },
+    {
+      type: 'normal',
+      icon: '🛣️',
+      title: '湾区自驾 & 机场通勤速查',
+      items: [
+        '<strong>南湾往返旧金山首选 I-280</strong>：比 US-101 车少、路况好，沿途水晶湖风光极美，周末单程约 55 分钟。',
+        '<strong>金门大桥过桥费</strong>：只在<strong>南向进城方向</strong>自动感应收费（无现金收费亭，约 $9–$10）；如果租车不想折腾 FasTrak 手续费，只在南岸 Crissy Field 拍金门大桥就完全免费！',
+        '<strong>周日去机场时间</strong>：San Jose 到 <strong>SJC</strong> 仅 10–15 分钟；到 <strong>SFO</strong> 约 45–55 分钟，周日傍晚建议多预留 20 分钟缓冲。'
+      ]
+    }
+  ],
+
+  checklist: [
+    { id: 'chk-id', label: '有效 Photo ID（驾照 / 护照）', hint: '周五进 Google 园区换访客 Badge & 坐飞机必带！' },
+    { id: 'chk-ticket', label: '王力宏演唱会电子票存入 Apple / Google Wallet', hint: '提前离线保存，防止 SAP Center 门口信号拥堵' },
+    { id: 'chk-bag', label: '一只轻便小包（≤ 5"×9"×2"）', hint: '周六进 SAP Center 走免 X 光极速通道神器' },
+    { id: 'chk-jacket', label: '防风外套 / 轻羽绒 + 围巾', hint: '半月湾日落、金门大桥吹风与晚间回程保暖' },
+    { id: 'chk-sunglasses', label: '墨镜 & 舒适好走的运动鞋', hint: '加州冬日阳光充足；斯坦福、Google 与旧金山步数较足' },
+    { id: 'chk-power', label: '充电宝 + 车载手机支架/充电线', hint: '拍照、录像演唱会、全天导航刚需' },
+    { id: 'chk-umbrella', label: '轻便折叠伞（以防周五偶发小雨）', hint: '西雅图选手自带防雨技能，备着更稳妥' },
+    { id: 'chk-google', label: '提前确认周五 Google 访客登记信息', hint: '确认和东道主约好的园区大楼与集合时间' }
+  ]
+};
