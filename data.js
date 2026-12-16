@@ -1,5 +1,5 @@
 // 旧金山湾区 4天3晚冬日漫游数据（2026.12.17 - 12.20）
-// 如需微调酒店、航班或餐厅，直接修改此文件即可生效。
+// 如需微调行程、航班或餐厅，直接修改此文件即可生效。
 
 window.TRIP_DATA = {
   tripStart: '2026-12-17',
@@ -10,20 +10,20 @@ window.TRIP_DATA = {
       id: 'd0',
       shortLabel: 'D0 周四晚',
       dateTag: 'DAY 0 · 12/17 (周四)',
-      title: '深夜抵达湾区 · 入住 San Jose',
+      title: '深夜抵达湾区 · 回 San Jose 休息',
       weather: '🌙 晴朗微凉 7–15°C',
       color: '#5E6B73',
-      summary: '23:00 落地直接回 San Jose 住处休息养精蓄锐，周五不早起！',
+      summary: '23:00 落地直接回 San Jose 休息养精蓄锐，周五不早起！',
       callout: '✈️ 机场提示：SJC 圣何塞机场到市区仅 10–15 分钟；SFO 旧金山机场深夜不堵车，走 101/280 到 San Jose 约 40–50 分钟。',
       stops: [
         {
           id: 'd0-arrive',
           time: '23:00',
-          badge: '抵达入住',
+          badge: '深夜抵达',
           badgeType: 'fixed',
-          title: '抵达旧金山湾区 → 入住 San Jose',
-          en: 'Arrival & Check-in · San Jose, CA',
-          desc: '晚上 11 点落地后直接取车或打车回 San Jose 住处办理入住。周四到周日全程常驻 San Jose，不用换酒店，周六晚上看王力宏演唱会就在家门口！',
+          title: '抵达旧金山湾区 → 回 San Jose',
+          en: 'Arrival · San Jose, CA',
+          desc: '晚上 11 点落地后直接回 San Jose 休息。全程住 San Jose 超省心，周六晚上去 SAP Center 看王力宏演唱会就在家门口！',
           highlights: [
             '周四晚好好休息，周五上午特意安排 09:45 再出门，拒绝特种兵早起',
             '顺手确认一下周五进 Google 需要的 Photo ID（护照/驾照）随身带好'
@@ -136,7 +136,7 @@ window.TRIP_DATA = {
       title: '旧金山轻装精华游 · 晚间王力宏演唱会！',
       weather: '☀️ 多云间晴 8–18°C',
       color: '#C84B31',
-      summary: '周六把行李全留住处，空车轻装进旧金山玩足 6 小时 → 16:00 准时回 San Jose → 吃晚饭步行去 SAP Center 听王力宏！',
+      summary: '周六把行李全留 San Jose，空车轻装进旧金山玩足 6 小时 → 16:00 准时回 San Jose → 吃晚饭步行去 SAP Center 听王力宏！',
       callout: '🛡️ 本地人铁律：① 行李留 San Jose 空车进 SF，车内绝不放任何包/购物袋防砸车；② 16:00 务必启程返南湾，从容吃晚饭+安检入场，绝不赶场！',
       stops: [
         {
@@ -198,7 +198,7 @@ window.TRIP_DATA = {
           badge: '演唱会最佳拍档',
           title: 'San Pedro Square Market 演前晚餐',
           en: 'San Pedro Square Market · 8-Min Walk to SAP Center',
-          desc: '就在 SAP Center 步行 8–10 分钟的宝藏美食市集！先回住处放包换轻装（或直接把车停在 Market 车库），在这里吃完拉面/披萨/Taco 直接溜达进场馆，完美避开场馆门口大堵车。',
+          desc: '就在 SAP Center 步行 8–10 分钟的宝藏美食市集！先回 San Jose 放包换轻装（或直接把车停在 Market 车库），在这里吃完拉面/披萨/Taco 直接溜达进场馆，完美避开场馆门口大堵车。',
           highlights: [
             '超省心停车秘籍：停在 Market & San Pedro Square Garage，看完演唱会走回来取车，比停在 SAP Center 门口少堵 20–30 分钟！',
             '市集周六营业至午夜 00:00，散场后如果想喝一杯或吃夜宵也能无缝续摊'
@@ -215,7 +215,7 @@ window.TRIP_DATA = {
           variant: 'concert',
           title: '🎤 王力宏「最好的地方II」世界巡回演唱会',
           en: 'Wang Leehom · The Best Place II World Tour @ SAP Center',
-          desc: '全场大合唱的梦幻之夜！就在 San Jose 主场馆 SAP Center，散场回住处超近超爽，尽情享受！',
+          desc: '全场大合唱的梦幻之夜！就在 San Jose 主场馆 SAP Center，散场回 San Jose 超近超爽，尽情享受！',
           highlights: [
             '时间确认：19:00 开放入场（Doors Open），20:00 正式开演（Showtime），建议 19:15 前抵达安检',
             '电子票准备：提前在手机里把 Ticketmaster / 购票平台的电子票加入 Apple Wallet 或 Google Wallet，防止现场人多没网打不开',
@@ -237,7 +237,7 @@ window.TRIP_DATA = {
       weather: '⛅ 多云温和 5–16°C',
       color: '#C68B2C',
       summary: '演唱会后睡个懒觉 → 吃顿湾区顶流早茶/Brunch → 打卡 Apple Park 宇宙飞船 → Valley Fair 买咖啡伴手礼 → 从容去机场回西雅图！',
-      callout: '🧳 退房后防盗提醒：周日行李在后备箱时，尽量停在 Cupertino / Valley Fair 等明亮人多的车库，并拉好后备箱遮物帘，人车离开前不留贵重包在座椅上。',
+      callout: '🧳 返程行李提醒：周日行李可以先放 San Jose，去机场前再顺路回来拿；如果带在车上，尽量停在 Cupertino / Valley Fair 等明亮人多的车库并拉好后备箱遮物帘。',
       stops: [
         {
           id: 'd3-dimsum',
@@ -245,7 +245,7 @@ window.TRIP_DATA = {
           badge: '睡到自然醒',
           title: '湾区顶流广式早茶 / 美式 Brunch',
           en: 'Koi Palace / Cooking Papa / The Breakfast Club',
-          desc: '前一晚嗨完演唱会，周日睡到 9:30 自然醒退房！吃一顿热腾腾的湾区天花板级早茶或招牌 Brunch，完美开启收官日。',
+          desc: '前一晚嗨完演唱会，周日睡到 9:30 自然醒！吃一顿热腾腾的湾区天花板级早茶或招牌 Brunch，完美开启收官日。',
           highlights: [
             '港式早茶首选：Koi Palace 鲤鱼门（Milpitas，周日 10:00 开门，建议提前在 Yelp 线上取号！）或 Cooking Papa 灶王爷（Santa Clara，烧腊+点心性价比之王）',
             '美式早午餐首选：The Breakfast Club at Midtown（San Jose 本地人气王，华夫饼与班尼迪克蛋超绝）'
@@ -446,7 +446,7 @@ window.TRIP_DATA = {
       icon: '🚨',
       title: '旧金山市区防砸车红线（Bipping 铁律）',
       items: [
-        '<strong>周六空车进城最安全</strong>：把所有行李箱留在 San Jose 住处，绝对不要拉着行李逛旧金山市区。',
+        '<strong>周六空车进城最安全</strong>：把所有行李箱留在 San Jose，绝对不要拉着行李逛旧金山市区。',
         '<strong>车内零可见物</strong>：离开车时，座椅、脚垫、中控台上连充电线、空购物袋、外套都别留，后备箱也不要在停车场当场打开塞贵重包。',
         '<strong>停车首选室内车库</strong>：在旧金山尽量停有管理员/闸机的室内停车楼（如 Embarcadero Center Garage、Sutter-Stockton Garage、Pier 39 Garage），避开偏僻路边。'
       ]
