@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>旧金山湾区 4天3晚冬日漫游 · 2026.12.17–12.20</title>
-  <meta name="description" content="西雅图老友湾区专享行程单：住 San Jose · 周五 Google 园区午餐 + 半月湾日落 · 周六旧金山轻装一日游 + 王力宏 SAP Center 演唱会 · 周日苹果飞碟 & 湾区美食。" />
+  <meta name="description" content="西雅图老友湾区专享行程单：住 San Jose · 周五硅谷科技单向线（Apple Park + Google 午餐 + 斯坦福）· 周六旧金山 + 王力宏 SAP Center 演唱会 · 周日 Santa Cruz & Capitola 看海 + SJC 返程。" />
   <meta name="theme-color" content="#FAF7F2" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -12,7 +12,7 @@
   <!-- Open Graph / WeChat Link Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="旧金山湾区 4天3晚冬日漫游 · 12/17–12/20" />
-  <meta property="og:description" content="住 San Jose · Google 园区午餐 · 旧金山精华 · 王力宏 SAP Center 演唱会 · 一键导航 & 美食贴士" />
+  <meta property="og:description" content="住 San Jose · Google 园区午餐 · 旧金山精华 · 王力宏演唱会 · Santa Cruz 看海 · 一键导航" />
   <meta property="og:url" content="https://box-lin.github.io/sf/" />
 
   <!-- Golden Gate inline SVG favicon -->
@@ -121,65 +121,64 @@
 
       <div class="map-filter-pills" id="mapFilterPills">
         <button class="filter-chip is-active" type="button" data-map-day="all">全部站点</button>
-        <button class="filter-chip" type="button" data-map-day="d1">D1 硅谷+半月湾</button>
+        <button class="filter-chip" type="button" data-map-day="d1">D1 硅谷科技线</button>
         <button class="filter-chip" type="button" data-map-day="d2">D2 旧金山+演唱会</button>
-        <button class="filter-chip" type="button" data-map-day="d3">D3 苹果+逛街</button>
+        <button class="filter-chip" type="button" data-map-day="d3">D3 南线看海</button>
       </div>
 
       <div class="map-card">
-        <svg id="bayAreaSvg" class="bay-svg" viewBox="0 0 380 480" role="img" aria-label="旧金山湾区行程路线地图">
+        <svg id="bayAreaSvg" class="bay-svg" viewBox="0 0 380 520" role="img" aria-label="旧金山湾区及圣克鲁兹海岸行程路线地图">
           <defs>
             <linearGradient id="oceanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stop-color="#D7ECEF" />
               <stop offset="100%" stop-color="#E7F3F4" />
-            </linearGradient>
-            <linearGradient id="bayWaterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#CBE4E8" />
-              <stop offset="100%" stop-color="#DDF0F2" />
             </linearGradient>
             <filter id="pinShadow" x="-30%" y="-30%" width="160%" height="160%">
               <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1C252C" flood-opacity="0.22" />
             </filter>
           </defs>
 
-          <!-- Ocean background -->
-          <rect x="0" y="0" width="380" height="480" fill="url(#oceanGrad)" />
+          <!-- Ocean background (Pacific + Monterey Bay) -->
+          <rect x="0" y="0" width="380" height="520" fill="url(#oceanGrad)" />
 
           <!-- Marin Headlands (North of Golden Gate) -->
-          <path d="M 0 0 L 175 0 L 170 42 Q 145 55 112 52 Q 82 50 58 64 L 0 60 Z" fill="#EFE7DA" stroke="#DFD4C2" stroke-width="1.2" />
+          <path d="M 0 0 L 175 0 L 170 40 Q 145 53 112 50 Q 82 48 58 62 L 0 58 Z" fill="#EFE7DA" stroke="#DFD4C2" stroke-width="1.2" />
 
           <!-- East Bay Landmass -->
-          <path d="M 192 0 L 380 0 L 380 480 L 285 480 L 260 390 Q 252 340 245 295 Q 232 230 220 175 Q 212 122 204 85 Q 195 45 192 0 Z" fill="#EFE7DA" stroke="#DFD4C2" stroke-width="1.2" />
+          <path d="M 192 0 L 380 0 L 380 390 L 300 360 Q 254 320 245 276 Q 232 218 220 170 Q 212 120 204 82 Q 195 44 192 0 Z" fill="#EFE7DA" stroke="#DFD4C2" stroke-width="1.2" />
 
-          <!-- San Francisco Peninsula & South Bay -->
-          <path d="M 92 78 Q 124 72 146 78 Q 160 88 164 114 Q 168 158 182 205 Q 204 265 224 308 Q 250 356 296 392 L 380 432 L 380 480 L 92 480 Q 108 420 112 378 Q 106 332 95 288 Q 84 240 88 195 Q 92 148 86 108 Z" fill="#F8F3EA" stroke="#DDD1BF" stroke-width="1.5" />
+          <!-- San Francisco Peninsula, South Bay & Santa Cruz Mountains -->
+          <path d="M 92 74 Q 124 68 146 74 Q 160 84 164 110 Q 168 152 182 198 Q 204 252 232 292 Q 262 328 312 350 L 380 375 L 380 520 L 292 520 Q 262 482 222 462 Q 186 446 150 444 Q 112 436 96 390 Q 86 332 90 274 Q 88 214 90 162 Q 92 122 86 98 Z" fill="#F8F3EA" stroke="#DDD1BF" stroke-width="1.5" />
 
-          <!-- San Francisco Bay water label -->
-          <text x="206" y="196" text-anchor="middle" class="map-water-label">SF BAY</text>
-          <text x="22" y="218" class="map-water-label" transform="rotate(-84 22 218)">PACIFIC OCEAN</text>
+          <!-- Water labels -->
+          <text x="206" y="192" text-anchor="middle" class="map-water-label">SF BAY</text>
+          <text x="24" y="256" class="map-water-label" transform="rotate(-84 24 256)">PACIFIC OCEAN</text>
+          <text x="118" y="498" text-anchor="middle" class="map-water-label">MONTEREY BAY</text>
 
           <!-- Golden Gate Bridge graphic -->
-          <line x1="115" y1="53" x2="115" y2="79" stroke="#C84B31" stroke-width="3" stroke-linecap="round" />
+          <line x1="115" y1="51" x2="115" y2="75" stroke="#C84B31" stroke-width="3" stroke-linecap="round" />
 
-          <!-- Scenic Highway I-280 & US-101 subtle guides -->
-          <path d="M 122 104 Q 126 168 152 246 Q 178 310 232 372" fill="none" stroke="#C6B9A6" stroke-width="1.5" stroke-dasharray="4 4" />
-          <path d="M 145 104 Q 164 176 196 266 Q 222 328 265 380" fill="none" stroke="#D2C7B7" stroke-width="1.2" stroke-dasharray="2 4" />
-          <text x="115" y="182" class="map-hwy-label" transform="rotate(72 115 182)">I-280 最美高速</text>
-          <text x="163" y="212" class="map-hwy-label" transform="rotate(71 163 212)">US-101</text>
+          <!-- Scenic Highways: I-280, US-101, CA-17 -->
+          <path d="M 122 100 Q 126 164 156 234 Q 186 290 248 334" fill="none" stroke="#C6B9A6" stroke-width="1.5" stroke-dasharray="4 4" />
+          <path d="M 145 100 Q 164 168 196 246 Q 226 296 270 336" fill="none" stroke="#D2C7B7" stroke-width="1.2" stroke-dasharray="2 4" />
+          <path d="M 248 342 Q 230 390 202 448" fill="none" stroke="#C6B9A6" stroke-width="1.6" stroke-dasharray="4 4" />
+
+          <text x="114" y="176" class="map-hwy-label" transform="rotate(69 114 176)">I-280 最美高速</text>
+          <text x="240" y="402" class="map-hwy-label">CA-17 红杉山路</text>
 
           <!-- Airports badges -->
-          <g class="map-airport" transform="translate(168, 158)">
+          <g class="map-airport" transform="translate(168, 152)">
             <rect x="-22" y="-10" width="44" height="19" rx="9" fill="#FFFFFF" stroke="#B7C4CA" stroke-width="1" />
             <text x="0" y="3" text-anchor="middle" class="map-airport-text">✈ SFO</text>
           </g>
-          <g class="map-airport" transform="translate(324, 314)">
-            <rect x="-22" y="-10" width="44" height="19" rx="9" fill="#FFFFFF" stroke="#B7C4CA" stroke-width="1" />
-            <text x="0" y="3" text-anchor="middle" class="map-airport-text">✈ SJC</text>
+          <g class="map-airport" transform="translate(324, 278)">
+            <rect x="-22" y="-10" width="44" height="19" rx="9" fill="#FFFFFF" stroke="#C84B31" stroke-width="1.3" />
+            <text x="0" y="3" text-anchor="middle" class="map-airport-text" style="fill:#C84B31">✈ SJC</text>
           </g>
 
           <!-- Region labels -->
-          <text x="16" y="42" class="map-region-label">Marin 北岸</text>
-          <text x="292" y="454" class="map-region-label">San Jose</text>
+          <text x="16" y="40" class="map-region-label">Marin 北岸</text>
+          <text x="304" y="376" class="map-region-label">San Jose</text>
 
           <!-- Dynamic route polylines & pins injected by JS -->
           <g id="mapRoutesLayer"></g>
@@ -187,10 +186,10 @@
         </svg>
 
         <div class="map-legend">
-          <span><i class="legend-dot" style="background:#1F6F78"></i>D1 硅谷 & 半月湾</span>
+          <span><i class="legend-dot" style="background:#1F6F78"></i>D1 硅谷科技线</span>
           <span><i class="legend-dot" style="background:#C84B31"></i>D2 旧金山市区</span>
           <span><i class="legend-dot" style="background:#5B3A82"></i>演唱会</span>
-          <span><i class="legend-dot" style="background:#C68B2C"></i>D3 苹果 & 逛街</span>
+          <span><i class="legend-dot" style="background:#C68B2C"></i>D3 南线看海</span>
         </div>
       </div>
 
