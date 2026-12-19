@@ -135,7 +135,7 @@ window.TRIP_DATA = {
       title: '旧金山轻装精华游 · 晚间王力宏演唱会！',
       weather: '☀️ 多云间晴 8–18°C',
       color: '#C84B31',
-      summary: '10:00 从 San Jose 空车轻装出发，旧金山精华玩足 5 小时（省去堵车排队的九曲花街，节奏超舒服！）→ 16:00 准时回 San Jose → 吃晚饭步行去 SAP Center 听王力宏！',
+      summary: '10:00 从 San Jose 空车轻装出发，旧金山精华玩足 5 小时（西北进、西南出，全程不绕路！）→ 16:00 准时回 San Jose → 吃晚饭步行去 SAP Center 听王力宏！',
       callout: '🛡️ 本地人铁律：① 行李留 San Jose 空车进 SF，车内绝不放任何包/购物袋防砸车；② 16:00 务必启程返南湾，从容吃晚饭+安检入场，绝不赶场！',
       stops: [
         {
@@ -179,7 +179,7 @@ window.TRIP_DATA = {
           badge: '轻松收官 · 顺路上高速',
           title: '六姐妹彩绘屋 & 双子峰全景（或联合广场圣诞树）',
           en: 'Painted Ladies & Twin Peaks · or Union Square Holiday Tree',
-          desc: '跳过拥堵排队的九曲花街，把下午最美的 1.5 小时留给不绕路的经典收官——逛完顺着西南方向直接接上 I-280 回 San Jose，丝滑不走回头路！',
+          desc: '把下午最舒服的 1.5 小时留给经典收官地标——逛完顺着西南方向直接接上 I-280 回 San Jose，丝滑不走回头路！',
           highlights: [
             '风景顺路线（最推荐）：Alamo Square「Painted Ladies 六姐妹彩绘屋」草坪拍明信片天际线（25 分钟）→ 开车 12 分钟上 Twin Peaks 双子峰，下午三点半斜阳 360° 俯瞰旧金山全景，下山 5 分钟直上 I-280 回家！',
             '圣诞城市线（备选）：离渡轮大厦 8 分钟去 Union Square 联合广场打卡 Macy\'s 巨型圣诞树与露天滑冰场，顺路看 Powell St 叮当车（停 Sutter-Stockton Garage）'
