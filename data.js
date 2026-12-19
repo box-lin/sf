@@ -135,37 +135,37 @@ window.TRIP_DATA = {
       title: '旧金山轻装精华游 · 晚间王力宏演唱会！',
       weather: '☀️ 多云间晴 8–18°C',
       color: '#C84B31',
-      summary: '周六把行李全留 San Jose，空车轻装北上旧金山玩足 6 小时 → 16:00 准时回 San Jose → 吃晚饭步行去 SAP Center 听王力宏！',
+      summary: '10:00 从 San Jose 空车轻装出发，旧金山精华玩足 5 小时（省去堵车排队的九曲花街，节奏超舒服！）→ 16:00 准时回 San Jose → 吃晚饭步行去 SAP Center 听王力宏！',
       callout: '🛡️ 本地人铁律：① 行李留 San Jose 空车进 SF，车内绝不放任何包/购物袋防砸车；② 16:00 务必启程返南湾，从容吃晚饭+安检入场，绝不赶场！',
       stops: [
         {
           id: 'd2-ggb',
-          transit: '🚗 09:00 从 San Jose 走 I-280 最美高速正北进城，约 55 分钟',
-          time: '10:00 — 11:30',
-          badge: '旧金山名片',
+          transit: '🚗 10:00 从 San Jose 走 I-280 → 19th Ave 直插西北海滨，约 55–60 分钟',
+          time: '11:00 — 12:15',
+          badge: '旧金山名片 · 顺路首站',
           title: '金门大桥 & 艺术宫',
           en: 'Golden Gate Bridge & Palace of Fine Arts',
-          desc: '周末早上 280 一路畅通，沿着水晶湖开进城！先拿下旧金山最经典的「国际橙」金门大桥，再花 5 分钟挪步到湖畔罗马风艺术宫拍大片。',
+          desc: '上午 10 点睡饱从容出发，走 I-280 最美高速直接避开市中心堵车，直奔西北角海滨！先拿下标志性「国际橙」金门大桥，再花 5 分钟挪步湖畔罗马风艺术宫拍大片。',
           highlights: [
-            '免过桥费最佳机位：南岸 Crissy Field 海滩步道 / Golden Gate Overlook，平视整座红桥超震撼',
-            '明信片俯瞰机位：北岸 Battery Spencer（注意：回程南向过桥自动收 FasTrak 过桥费约 $9–$10）',
-            '艺术宫（Palace of Fine Arts）：距离大桥仅 5 分钟车程，穹顶倒映湖面 + 天鹅，12 月上午光线极柔和'
+            '免过桥费最省时机位：南岸 Crissy Field 海滩步道 / Golden Gate Overlook，平视整座红桥超震撼，不用排队过桥',
+            '想看俯瞰全景：也可过桥上北岸 Battery Spencer（注意回程南向自动收 FasTrak 过桥费约 $9–$10，且周六中午山顶车位稍紧张）',
+            '艺术宫（Palace of Fine Arts）：距金门大桥仅 5 分钟车程，罗马穹顶倒映湖面 + 天鹅，正午前后光线超通透，逛 25 分钟刚刚好'
           ],
-          address: 'Golden Gate Bridge Welcome Center & 3601 Lyon St, San Francisco, CA',
+          address: 'Crissy Field & 3601 Lyon St, San Francisco, CA',
           mapQuery: 'Palace of Fine Arts, San Francisco, CA',
           mapPin: { x: 112, y: 70, label: '金门大桥/艺术宫', day: 'd2', color: '#C84B31', order: 1, labelAnchor: 'end', labelDx: -14, labelDy: 4 }
         },
         {
           id: 'd2-wharf',
-          transit: '🚗 车程约 10 分钟（建议停室内停车楼）',
-          time: '11:45 — 13:20',
+          transit: '🚗 沿 Marina Blvd 海滨大道向东开，约 12–15 分钟',
+          time: '12:30 — 14:15',
           badge: '海滨午餐 · 双路线可选',
-          title: '渔人码头 / 渡轮大厦周六市集',
-          en: 'Fisherman\'s Wharf (Pier 39) or Ferry Building Farmers Market',
-          desc: '两套风格任选其一，都很顺路！经典打卡选渔人码头，吃货逛市集强烈安利周六限定的渡轮大厦农夫市集。',
+          title: '渡轮大厦周六市集 / 渔人码头午餐',
+          en: 'Ferry Building Farmers Market or Fisherman\'s Wharf (Pier 39)',
+          desc: '正好卡在最舒服的午饭点！本地吃货首选周六限定的渡轮大厦农夫市集；如果朋友第一次来 SF 想看海狮，选渔人码头同样顺路。',
           highlights: [
-            '路线 A（经典打卡）：Pier 39 看晒太阳的海狮群 → Boudin 吃酸面包碗蛤蜊浓汤 → Ghirardelli 广场喝热巧克力',
-            '路线 B（本地吃货最爱）：Ferry Building 渡轮大厦周六农夫市集，现开 Hog Island 生蚝 + 蓝瓶咖啡 + Gott\'s 汉堡'
+            '路线 A（强烈推荐 · 本地吃货最爱）：Ferry Building 渡轮大厦，室外周六农夫市集开到 14:00，室内美食大厅全天营业——现开 Hog Island 生蚝 + Gott\'s 汉堡 + Blue Bottle 咖啡，坐海湾大桥边吃超惬意',
+            '路线 B（经典游客打卡）：Pier 39 看晒太阳的海狮群 → Boudin 喝热乎乎酸面包碗蛤蜊浓汤 → Ghirardelli 广场吃热巧克力圣代'
           ],
           tip: '🅿️ 停车建议：优先停 Embarcadero Center Garage 或 Pier 39 Garage 等有安保的室内车库，不要把任何物品留在车内可见处。',
           address: '1 Ferry Building / Pier 39, San Francisco, CA',
@@ -174,30 +174,29 @@ window.TRIP_DATA = {
         },
         {
           id: 'd2-city',
-          transit: '🚗 车程约 10–15 分钟',
-          time: '13:35 — 15:50',
-          badge: '圣诞限定氛围',
-          title: '九曲花街 · 联合广场圣诞树 · 叮当车',
-          en: 'Lombard St · Union Square Holiday Tree & Cable Car',
-          desc: '串起旧金山最有味道的起伏街道与 12 月限定圣诞气氛！时间充裕还可顺路绕去 Alamo Square 拍「六姐妹彩绘屋」或登双子峰看全景。',
+          transit: '🚗 往西南顺路开约 10–15 分钟（直通回程 I-280 方向）',
+          time: '14:30 — 15:55',
+          badge: '轻松收官 · 顺路上高速',
+          title: '六姐妹彩绘屋 & 双子峰全景（或联合广场圣诞树）',
+          en: 'Painted Ladies & Twin Peaks · or Union Square Holiday Tree',
+          desc: '跳过拥堵排队的九曲花街，把下午最美的 1.5 小时留给不绕路的经典收官——逛完顺着西南方向直接接上 I-280 回 San Jose，丝滑不走回头路！',
           highlights: [
-            '九曲花街（Lombard St）：八道发卡弯经典地标，站在坡底仰拍最出片',
-            '联合广场（Union Square）：12 月中旬矗立着 Macy\'s 巨型圣诞树与露天滑冰场，顺路在 Powell St 拍铛铛驶过的复古叮当车 Cable Car',
-            '加码二选一：Alamo Square 六姐妹彩绘屋（拍照 15 分钟搞定）或 Twin Peaks 双子峰 360° 俯瞰城市'
+            '风景顺路线（最推荐）：Alamo Square「Painted Ladies 六姐妹彩绘屋」草坪拍明信片天际线（25 分钟）→ 开车 12 分钟上 Twin Peaks 双子峰，下午三点半斜阳 360° 俯瞰旧金山全景，下山 5 分钟直上 I-280 回家！',
+            '圣诞城市线（备选）：离渡轮大厦 8 分钟去 Union Square 联合广场打卡 Macy\'s 巨型圣诞树与露天滑冰场，顺路看 Powell St 叮当车（停 Sutter-Stockton Garage）'
           ],
-          tip: '⏰ 硬性闹钟：16:00 准时结束市区行程走 I-280 回 San Jose，预留充足时间吃晚饭 & 轻装进演唱会！',
-          address: '1070 Lombard St & 333 Post St, San Francisco, CA',
-          mapQuery: 'Union Square, San Francisco, CA',
-          mapPin: { x: 126, y: 114, label: '联合广场/花街', day: 'd2', color: '#C84B31', order: 3, labelAnchor: 'end', labelDx: -14, labelDy: 4 }
+          tip: '⏰ 硬性闹钟：16:00 准时上 I-280 返回 San Jose，留足时间回家放东西、换轻便小包再去吃演前晚餐！',
+          address: 'Alamo Square & Twin Peaks Blvd / 333 Post St, San Francisco, CA',
+          mapQuery: 'Painted Ladies, Alamo Square, San Francisco, CA',
+          mapPin: { x: 126, y: 114, label: '六姐妹/双子峰', day: 'd2', color: '#C84B31', order: 3, labelAnchor: 'end', labelDx: -14, labelDy: 4 }
         },
         {
           id: 'd2-presdinner',
-          transit: '🚗 16:00 准时走 I-280 返回 San Jose，约 55–65 分钟',
-          time: '17:30 — 18:45',
+          transit: '🚗 16:00 准时走 I-280 返回 San Jose（约 55–65 分钟），回家休整换小包',
+          time: '17:45 — 18:50',
           badge: '演唱会最佳拍档',
           title: 'San Pedro Square Market 演前晚餐',
           en: 'San Pedro Square Market · 8-Min Walk to SAP Center',
-          desc: '就在 SAP Center 步行 8–10 分钟的宝藏美食市集！先回 San Jose 放包换轻装，再把车停在 Market 车库，吃完拉面/披萨/Taco 直接溜达进场馆，完美避开场馆门口大堵车。',
+          desc: '约 17:05 回到 San Jose 放东西换轻装，17:45 到距 SAP Center 步行仅 8–10 分钟的美食市集吃晚饭！拉面/披萨/Taco 随吃随走，完美避开场馆门口大堵车。',
           highlights: [
             '超省心停车秘籍：停在 Market & San Pedro Square Garage，看完演唱会走回来取车，比停在 SAP Center 门口少堵 20–30 分钟！',
             '市集周六营业至午夜 00:00，散场后如果想喝一杯或吃夜宵也能无缝续摊'
